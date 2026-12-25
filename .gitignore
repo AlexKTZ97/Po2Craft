@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# bankroll and sales: only commit while this repo is private
+.claude/skills/poe2-craft/ledger.json
