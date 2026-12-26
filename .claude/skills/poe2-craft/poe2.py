@@ -111,8 +111,10 @@ def read_item(src):
             side = None
             continue
         m = c[0]
-        v = float(re.search(r"\d+(?:\.\d+)?", clean).group())
-        t = [i for i, t in enumerate(m["tiers"]) if t["ranges"] and t["ranges"][0][0] <= v <= t["ranges"][0][1]]
+        # every number must fit: tiers of "Adds # to #" overlap on the first one alone
+        v = [float(x) for x in re.findall(r"\d+(?:\.\d+)?", clean)]
+        t = [i for i, t in enumerate(m["tiers"]) if t["ranges"]
+             and all(min(map(abs, r)) <= x <= max(map(abs, r)) for x, r in zip(v, t["ranges"]))]
         found.append({"text": clean, "mod": m, "tier": len(m["tiers"]) - t[-1] if t else None,
                       "unsure": side is None and len({x["type"] for x in c}) > 1})
         side = None
