@@ -56,6 +56,8 @@
 - **Θέλω:** +3 Level σε Cold, Fire, Lightning ή Chaos Spell Skills (prefix), Cast Speed 19%+ (suffix),
   42-46% more Spell Damage από Essence (prefix).
 - **Essence:** Greater Essence of Sorcery.
+- **Δεν βγήκε στις αγγελίες της 28/12/2026:** wands με +4 Cold και Cast Speed 19-23% ζητούσαν από 10 ex, ένα και με
+  Critical Spell Damage Bonus. Χρειάζεται 100 ex.
 - **Προσοχή:** οι πιθανότητες των wands είναι εν μέρει εκτιμήσεις, επειδή το Level έγινε prefix στο 1.0. Επίσης το 3,2%
   μετράει και τα τέσσερα στοιχεία. Για ένα συγκεκριμένο είναι 0,8%, οπότε πρέπει να πουλιούνται όλα.
 
