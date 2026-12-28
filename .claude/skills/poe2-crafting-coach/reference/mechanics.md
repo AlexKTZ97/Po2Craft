@@ -221,6 +221,7 @@ Forgemarks αποκαλύπτονται στο «Reforging Bench» [D3]. ❓ Δ�
 
 | Θέμα | Τι ακολουθούμε |
 |---|---|
+| Το POE2_HTC βάζει όριο 55 στα Greater Transmutation και Augmentation | Το κείμενο των orbs γράφει 44 [D1], το ίδιο και το Maxroll [M]. Κρατάμε 44 |
 | Το Maxroll λέει ότι η Essence of the Body δουλεύει και δεν δουλεύει σε rings | Το κείμενο της Greater: δεν γράφει Ring [D1] |
 | Το Maxroll δίνει για amulets Life 120-149 στο ilvl 56 | Τα δεδομένα του 1.0.1: 140-159 στο ilvl 60 [H] |
 | Το poe2db γράφει σε άλλη σελίδα Alchemy μόνο σε Normal | Το κείμενο του item: Normal ή Magic [D1] |

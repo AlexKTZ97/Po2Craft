@@ -13,6 +13,10 @@ const { loadPrices } = await load('packages/optimizer/src/loadPrices.ts');
 const { runSolve } = await load('src/lib/solve.ts');
 const { limitsFor } = await load('src/lib/searchEffort.ts');
 const { mainLine } = await load('src/lib/policyPath.ts');
+// Το POE2_HTC βάζει 55 στα Greater Transmutation/Augmentation. Το κείμενο του orb (poe2db) και το Maxroll λένε 44.
+const { CURRENCY_FLOOR } = await load('packages/engine/src/types.ts');
+CURRENCY_FLOOR.transmute.greater = 44;
+CURRENCY_FLOOR.augment.greater = 44;
 const data = loadShippedPatch(SHIPPED_PATCH_DIR);
 const eng = { data, prices: loadPrices(SHIPPED_PATCH_DIR) };
 const [mode, arg, filter] = process.argv.slice(2);
