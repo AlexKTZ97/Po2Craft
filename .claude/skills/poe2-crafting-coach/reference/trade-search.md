@@ -20,6 +20,9 @@
 | Helmet | Energy Shield από 48+ flat και 68%+, ένα resistance 31+ | flat Energy Shield 48+, ένα resistance 31+ | Energy Shield helmet, ilvl 65+ |
 | Ring | element Damage 24+, Cast Speed 15+, ένα resistance 31+ | element Damage 24+, Cast Speed 15+ | Ring, ilvl 65+ |
 
+**Prismatic Ring (συνταγή 6).** Πώληση: Rare, attack damage όπως της βάσης, Fire 31+, Cold 31+, Lightning and Chaos Resistances 13+.
+Αγορά: Magic, ilvl 75+, attack damage, Fire **ή** Cold Resistance 26+, χωρίς Lightning Resistance.
+
 Στη Magic αγορά πρόσεχε το ilvl: η Greater Essence μπορεί να μη δουλέψει σε χαμηλό. Βάλε το ίδιο ελάχιστο με τη Normal.
 
 ## Πώς διαβάζω τις αγγελίες
